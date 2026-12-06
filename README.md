@@ -1,6 +1,6 @@
 # Hush sound packs
 
-Sound packs for [Hush](https://github.com/moonwhaler/android-app). Hush lists the packs in `index.json` on its packs
+Sound packs for [Hush](https://github.com/moonwhaler/hush). Hush lists the packs in `index.json` on its packs
 screen (My sounds → Browse sound packs) and installs them from the releases of this repository.
 
 | Pack | Sounds |
@@ -19,7 +19,7 @@ Requires Python 3.11 or later, ffmpeg with libopus and a checkout of the Hush ap
 
 ```sh
 python3 fetch.py                       # downloads the recordings in sources.json into cache/
-python3 build.py ../android-app        # writes build/<id>-<version>.hushpack and index.json
+python3 build.py ../hush              # writes build/<id>-<version>.hushpack and index.json
 ```
 
 `packs/<id>/pack.toml` describes a pack in the format of the app's `tools/sounds/README.md`. Every pack is

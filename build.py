@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds every pack in packs/ and writes index.json.
 
-Usage: build.py <android-app checkout>
+Usage: build.py <Hush app checkout>
 
 Runs tools/sounds/pack.py of the Hush app for each packs/<id>/pack.toml, writes the
 .hushpack files to build/ and lists them in index.json with the URL of their
