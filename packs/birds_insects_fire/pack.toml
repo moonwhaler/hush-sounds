@@ -1,0 +1,109 @@
+[pack]
+id = "birds_insects_fire"
+version = 1
+name = "Birds, insects and fire"
+description = "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire."
+author = "Hush"
+homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[[sound]]
+key = "morning_birds"
+name = "Morning birds"
+description = "Sparrows, pigeons and other birds calling in the morning."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/re_veil_des_oiseaux.ogg"
+start = 50.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Réveil des oiseaux"
+author = "Joseph Sardin"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AR%C3%A9veil_des_oiseaux.ogg"
+
+[[sound]]
+key = "evening_forest"
+name = "Evening forest"
+description = "Birdsong in a forest on a summer evening."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/waidachswald_oberschefflenz_abend_20250616_2005.ogg"
+start = 95.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Waidachswald Oberschefflenz Abend 20250616 2005"
+author = "Evillan"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AWaidachswald_Oberschefflenz_Abend_20250616_2005.ogg"
+
+[[sound]]
+key = "pond_dusk"
+name = "Pond at dusk"
+description = "Frogs and crickets at a pond in the Dordogne."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/nature_sounds_ambience_in_a_dordogne_pond.ogg"
+start = 8.0
+length = 43.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Nature sounds ambience in a Dordogne pond"
+author = "Glaneur de sons"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ANature_sounds_ambience_in_a_Dordogne_pond.ogg"
+
+[[sound]]
+key = "cicadas"
+name = "Cicadas"
+description = "Cicadas singing in the Western Ghats."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/cicada_20200619.wav"
+start = 1.0
+length = 48.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Cicada 20200619"
+author = "Shyamal"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ACicada_20200619.wav"
+
+[[sound]]
+key = "campfire"
+name = "Campfire"
+description = "A small fire crackling."
+group = "NATURE"
+icon = "noise"
+
+[sound.bed]
+file = "../../cache/campfire_sound_ambience.ogg"
+start = 1.0
+length = 46.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Campfire sound ambience"
+author = "Glaneur de sons"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ACampfire_sound_ambience.ogg"

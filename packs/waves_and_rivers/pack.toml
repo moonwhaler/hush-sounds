@@ -1,0 +1,107 @@
+[pack]
+id = "waves_and_rivers"
+version = 1
+name = "Waves and rivers"
+description = "Field recordings of waves on a fjord and a pebble beach, two rivers and a shower."
+author = "Hush"
+homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[[sound]]
+key = "fjord_waves"
+name = "Waves on a fjord"
+description = "Waves breaking on a stony shore and pulling back."
+group = "WATER"
+icon = "surf"
+
+[sound.bed]
+file = "../../cache/oceanwavescrushing.ogg"
+start = 21.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Oceanwavescrushing"
+author = "Luftrum"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AOceanwavescrushing.ogg"
+
+[[sound]]
+key = "pebble_beach"
+name = "Pebble beach"
+description = "Small waves washing over pebbles."
+group = "WATER"
+icon = "surf"
+
+[sound.bed]
+file = "../../cache/on_a_pebble_beach.ogg"
+start = 6.5
+length = 30.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "On a pebble beach"
+author = "earthcalling"
+license = "Public domain"
+license_url = "https://creativecommons.org/publicdomain/mark/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AOn_a_pebble_beach.ogg"
+
+[[sound]]
+key = "river_weir"
+name = "River weir"
+description = "A river rushing over a weir."
+group = "WATER"
+icon = "surf"
+
+[sound.bed]
+file = "../../cache/vojni_kov_3_jez_str_eda.ogg"
+start = 137.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Vojníkov, 3. jez, středa"
+author = "Juandev"
+license = "Public domain"
+license_url = "https://creativecommons.org/publicdomain/mark/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AVojn%C3%ADkov%2C_3._jez%2C_st%C5%99eda.ogg"
+
+[[sound]]
+key = "mountain_river"
+name = "Mountain river"
+description = "A fast river coming down from a mountain lake."
+group = "WATER"
+icon = "surf"
+
+[sound.bed]
+file = "../../cache/ri_o_paria_en_nueva_florida.wav"
+start = 4.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Río Paria en Nueva Florida"
+author = "Huandy Laguna Ibarra"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AR%C3%ADo_Paria_en_Nueva_Florida.wav"
+
+[[sound]]
+key = "shower"
+name = "Shower"
+description = "Water running in a shower."
+group = "HOME"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/shower_sound_ambience.ogg"
+start = 187.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Shower Sound Ambience"
+author = "Wilfredo Rodríguez (Wilfredor)"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AShower_Sound_Ambience.ogg"

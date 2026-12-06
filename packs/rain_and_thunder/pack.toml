@@ -1,0 +1,128 @@
+[pack]
+id = "rain_and_thunder"
+version = 1
+name = "Rain and thunder"
+description = "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms."
+author = "Hush"
+homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[[sound]]
+key = "summer_storm"
+name = "Summer thunderstorm"
+description = "Steady rain with rolling thunder after a hot day."
+group = "WATER"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/thunderstorm_after_hot_summer_day_17_minutes_01_of.ogg"
+start = 71.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Thunderstorm after hot summer day 17 minutes 01 of 04"
+author = "stephan"
+license = "Public domain"
+license_url = "https://creativecommons.org/publicdomain/mark/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AThunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg"
+
+[[sound]]
+key = "light_rain"
+name = "Light rain in the woods"
+description = "Gentle rain in a forest with distant thunder."
+group = "WATER"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/light_rain_distant_thunder_july_5th_2016.wav"
+start = 11.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Light Rain Distant Thunder July 5th 2016"
+author = "kvgarlic"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ALight_Rain_Distant_Thunder_July_5th_2016.wav"
+
+[[sound]]
+key = "rain_window"
+name = "Rain on a window"
+description = "Rain and wind against a window pane."
+group = "WATER"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/rain_against_the_window.ogg"
+start = 4.5
+length = 60.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Rain against the window"
+author = "cori"
+license = "Public domain"
+license_url = "https://creativecommons.org/publicdomain/mark/1.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ARain_against_the_window.ogg"
+
+[[sound]]
+key = "rain_leaves"
+name = "Rain on leaves"
+description = "Rain falling on leaves close by."
+group = "WATER"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/rain_on_leaves_gravity_sound.wav"
+start = 4.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Rain on leaves (Gravity Sound)"
+author = "Gravity Sound"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ARain_on_leaves_(Gravity_Sound).wav"
+
+[[sound]]
+key = "rain_tent"
+name = "Rain on a tent"
+description = "Heavy summer rain drumming on a tent."
+group = "WATER"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/regen_in_de_tent_soundcloud_luc_de_bruijn.ogg"
+start = 378.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Regen in de tent - SoundCloud - luc de bruijn"
+author = "luc de bruijn"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://commons.wikimedia.org/wiki/File%3ARegen_in_de_tent_-_SoundCloud_-_luc_de_bruijn.ogg"
+
+[[sound]]
+key = "rain_street"
+name = "Rain on a street"
+description = "Rain and thunder with cars passing on a wet road."
+group = "PLACES"
+icon = "rain"
+
+[sound.bed]
+file = "../../cache/uetersen_regen_und_gewitter_01.ogg"
+start = 13.5
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Uetersen Regen und Gewitter 01"
+author = "Huhu Uet"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AUetersen_Regen_und_Gewitter_01.ogg"

@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "birds_insects_fire",
+      "version": 1,
+      "name": "Birds, insects and fire",
+      "description": "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v1/birds_insects_fire-1.hushpack",
+      "sha256": "fba455e185811815f14560a35592f4a6f619d237a9d996cc4bdd5cbaf9aed055",
+      "size": 2480133,
+      "sounds": 5,
+      "licenses": [
+        "CC0 1.0",
+        "CC BY 3.0"
+      ],
+      "minFormat": 1
+    },
+    {
+      "id": "rain_and_thunder",
+      "version": 1,
+      "name": "Rain and thunder",
+      "description": "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/rain_and_thunder-v1/rain_and_thunder-1.hushpack",
+      "sha256": "9af09880636aeea9ef5d1dc591a9cc7ffa25088b2b1c8361390dcfe9766b06ab",
+      "size": 2916537,
+      "sounds": 6,
+      "licenses": [
+        "Public domain",
+        "CC0 1.0",
+        "CC BY 4.0",
+        "CC BY 3.0"
+      ],
+      "minFormat": 1
+    },
+    {
+      "id": "waves_and_rivers",
+      "version": 1,
+      "name": "Waves and rivers",
+      "description": "Field recordings of waves on a fjord and a pebble beach, two rivers and a shower.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/waves_and_rivers-v1/waves_and_rivers-1.hushpack",
+      "sha256": "362fe52b78265530e34d5fb5225d31642589968759df58339f0dbb8f85b581dd",
+      "size": 2405245,
+      "sounds": 5,
+      "licenses": [
+        "CC BY 3.0",
+        "Public domain",
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "minFormat": 1
+    }
+  ]
+}
