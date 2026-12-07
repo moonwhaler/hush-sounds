@@ -1,8 +1,8 @@
 [pack]
 id = "waves_and_rivers"
-version = 1
-name = "Waves and rivers"
-description = "Field recordings of waves on a fjord and a pebble beach, two rivers and a shower."
+version = 2
+name = "Waves, rivers and waterfalls"
+description = "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall and a shower."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
 
@@ -11,7 +11,7 @@ key = "fjord_waves"
 name = "Waves on a fjord"
 description = "Waves breaking on a stony shore and pulling back."
 group = "WATER"
-icon = "surf"
+icon = "ocean"
 
 [sound.bed]
 file = "../../cache/oceanwavescrushing.ogg"
@@ -51,7 +51,7 @@ key = "river_weir"
 name = "River weir"
 description = "A river rushing over a weir."
 group = "WATER"
-icon = "surf"
+icon = "stream"
 
 [sound.bed]
 file = "../../cache/vojni_kov_3_jez_str_eda.ogg"
@@ -71,7 +71,7 @@ key = "mountain_river"
 name = "Mountain river"
 description = "A fast river coming down from a mountain lake."
 group = "WATER"
-icon = "surf"
+icon = "stream"
 
 [sound.bed]
 file = "../../cache/ri_o_paria_en_nueva_florida.wav"
@@ -105,3 +105,23 @@ author = "Wilfredo Rodríguez (Wilfredor)"
 license = "CC0 1.0"
 license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
 url = "https://commons.wikimedia.org/wiki/File%3AShower_Sound_Ambience.ogg"
+
+[[sound]]
+key = "waterfall"
+name = "Waterfall"
+description = "The full roar of a waterfall."
+group = "WATER"
+icon = "waterfall"
+
+[sound.bed]
+file = "../../cache/fs_559203_waterfall.wav"
+start = 30
+length = 60
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Waterfall"
+author = "saralana"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/saralana/sounds/559203/"

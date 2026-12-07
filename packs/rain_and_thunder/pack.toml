@@ -1,6 +1,6 @@
 [pack]
 id = "rain_and_thunder"
-version = 1
+version = 2
 name = "Rain and thunder"
 description = "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms."
 author = "Hush"
@@ -11,7 +11,7 @@ key = "summer_storm"
 name = "Summer thunderstorm"
 description = "Steady rain with rolling thunder after a hot day."
 group = "WATER"
-icon = "rain"
+icon = "thunder"
 
 [sound.bed]
 file = "../../cache/thunderstorm_after_hot_summer_day_17_minutes_01_of.ogg"
@@ -31,7 +31,7 @@ key = "light_rain"
 name = "Light rain in the woods"
 description = "Gentle rain in a forest with distant thunder."
 group = "WATER"
-icon = "rain"
+icon = "rain_light"
 
 [sound.bed]
 file = "../../cache/light_rain_distant_thunder_july_5th_2016.wav"
@@ -51,7 +51,7 @@ key = "rain_window"
 name = "Rain on a window"
 description = "Rain and wind against a window pane."
 group = "WATER"
-icon = "rain"
+icon = "rain_window"
 
 [sound.bed]
 file = "../../cache/rain_against_the_window.ogg"
@@ -72,7 +72,7 @@ key = "rain_leaves"
 name = "Rain on leaves"
 description = "Rain falling on leaves close by."
 group = "WATER"
-icon = "rain"
+icon = "rain_light"
 
 [sound.bed]
 file = "../../cache/rain_on_leaves_gravity_sound.wav"
@@ -92,7 +92,7 @@ key = "rain_tent"
 name = "Rain on a tent"
 description = "Heavy summer rain drumming on a tent."
 group = "WATER"
-icon = "rain"
+icon = "rain_heavy"
 
 [sound.bed]
 file = "../../cache/regen_in_de_tent_soundcloud_luc_de_bruijn.ogg"
@@ -112,7 +112,7 @@ key = "rain_street"
 name = "Rain on a street"
 description = "Rain and thunder with cars passing on a wet road."
 group = "PLACES"
-icon = "rain"
+icon = "rain_heavy"
 
 [sound.bed]
 file = "../../cache/uetersen_regen_und_gewitter_01.ogg"

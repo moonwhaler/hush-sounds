@@ -1,0 +1,129 @@
+[pack]
+id = "indoors"
+version = 1
+name = "Indoors"
+description = "Recordings of two ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
+author = "Hush"
+homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[[sound]]
+key = "grandfather_clock"
+name = "Grandfather clock"
+description = "A large pendulum clock ticking slowly in a quiet room."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/223959_klankbeeld_pendulum_slow_ten_o_clock.wav"
+start = 3.095
+length = 59.572
+crossfade = 0.4
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "223959 klankbeeld pendulum-slow-ten-o-clock"
+author = "klankbeeld"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://commons.wikimedia.org/wiki/File%3A223959_klankbeeld_pendulum-slow-ten-o-clock.wav"
+
+[[sound]]
+key = "wall_clock"
+name = "Wall clock"
+description = "A weight-driven wall clock in a wooden case."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/wws_wallclockwithweightticking.ogg"
+start = 1.306
+length = 41.486
+crossfade = 0.3
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "WWS Wallclockwithweightticking"
+author = "Work With Sounds / Technical Museum of Slovenia"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://commons.wikimedia.org/wiki/File%3AWWS_Wallclockwithweightticking.ogg"
+
+[[sound]]
+key = "fan"
+name = "Fan"
+description = "An electric fan running."
+group = "HOME"
+icon = "fan"
+
+[sound.bed]
+file = "../../cache/fs_170870_electric_fan.mp3"
+start = 1
+length = 54
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Electric Fan 01"
+author = "unfa"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/unfa/sounds/170870/"
+
+[[sound]]
+key = "washing_machine"
+name = "Washing machine"
+description = "A washing machine during its wash cycle."
+group = "HOME"
+icon = "laundry"
+
+[sound.bed]
+file = "../../cache/fs_156397_washing_machine.mp3"
+start = 10
+length = 60
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "washing machine washing 1"
+author = "Ama_Dis"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/Ama_Dis/sounds/156397/"
+
+[[sound]]
+key = "cat_purring"
+name = "Cat purring"
+description = "A cat purring contentedly."
+group = "HOME"
+icon = "cat"
+
+[sound.bed]
+file = "../../cache/fs_262955_cat_purring.mp3"
+start = 20
+length = 60
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Cat purring .wav"
+author = "pickleparade"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/pickleparade/sounds/262955/"
+
+[[sound]]
+key = "train"
+name = "Train carriage"
+description = "Inside a moving train carriage."
+group = "PLACES"
+icon = "train"
+
+[sound.bed]
+file = "../../cache/fs_322885_train_interior_ambiance.wav"
+start = 10
+length = 60
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Train interior ambiance"
+author = "VlatkoBlazek"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/VlatkoBlazek/sounds/322885/"

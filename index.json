@@ -3,44 +3,46 @@
   "packs": [
     {
       "id": "birds_insects_fire",
-      "version": 1,
+      "version": 2,
       "name": "Birds, insects and fire",
-      "description": "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire.",
+      "description": "Field recordings of morning birds, an evening forest, wind in a birch, a pond at dusk, cicadas and a campfire.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v1/birds_insects_fire-1.hushpack",
-      "sha256": "fba455e185811815f14560a35592f4a6f619d237a9d996cc4bdd5cbaf9aed055",
-      "size": 2480133,
-      "sounds": 5,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v2/birds_insects_fire-2.hushpack",
+      "sha256": "48d70ebbff9037505b44e5bf9996b309a4c929b6bf5f55a0704c48cd4705ddb9",
+      "size": 3018119,
+      "sounds": 6,
       "licenses": [
         "CC0 1.0",
-        "CC BY 3.0"
-      ],
-      "minFormat": 1
-    },
-    {
-      "id": "clocks",
-      "version": 1,
-      "name": "Clocks",
-      "description": "Recordings of a large pendulum clock and a weight-driven wall clock ticking in quiet rooms.",
-      "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/clocks-v1/clocks-1.hushpack",
-      "sha256": "dee7fc5387c7cbe444506d3a85b13346f90200773f33c8266b40f95d9fa0edbd",
-      "size": 798725,
-      "sounds": 2,
-      "licenses": [
+        "CC BY 3.0",
         "CC BY 4.0"
       ],
       "minFormat": 1
     },
     {
-      "id": "rain_and_thunder",
+      "id": "indoors",
       "version": 1,
+      "name": "Indoors",
+      "description": "Recordings of two ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v1/indoors-1.hushpack",
+      "sha256": "16422a1aac0a9c548eba69b6ff7d4d0780ec2efedbce15fbed0139ecf5c97ab1",
+      "size": 3117411,
+      "sounds": 6,
+      "licenses": [
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "minFormat": 1
+    },
+    {
+      "id": "rain_and_thunder",
+      "version": 2,
       "name": "Rain and thunder",
       "description": "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/rain_and_thunder-v1/rain_and_thunder-1.hushpack",
-      "sha256": "9af09880636aeea9ef5d1dc591a9cc7ffa25088b2b1c8361390dcfe9766b06ab",
-      "size": 2916537,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/rain_and_thunder-v2/rain_and_thunder-2.hushpack",
+      "sha256": "6dfccb1d9a5a2007e0ab5a7eba503ea3f9d0b36620fc8fa9f28234109a6e7715",
+      "size": 2916558,
       "sounds": 6,
       "licenses": [
         "Public domain",
@@ -52,14 +54,14 @@
     },
     {
       "id": "waves_and_rivers",
-      "version": 1,
-      "name": "Waves and rivers",
-      "description": "Field recordings of waves on a fjord and a pebble beach, two rivers and a shower.",
+      "version": 2,
+      "name": "Waves, rivers and waterfalls",
+      "description": "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall and a shower.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/waves_and_rivers-v1/waves_and_rivers-1.hushpack",
-      "sha256": "362fe52b78265530e34d5fb5225d31642589968759df58339f0dbb8f85b581dd",
-      "size": 2405245,
-      "sounds": 5,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/waves_and_rivers-v2/waves_and_rivers-2.hushpack",
+      "sha256": "fbb43a331222252488c4bc7f43631b0df034eeae333fd0e99c4cb27ae1ffb27f",
+      "size": 2975333,
+      "sounds": 6,
       "licenses": [
         "CC BY 3.0",
         "Public domain",
