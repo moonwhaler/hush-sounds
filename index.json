@@ -18,6 +18,21 @@
       "minFormat": 1
     },
     {
+      "id": "clocks",
+      "version": 1,
+      "name": "Clocks",
+      "description": "Recordings of a large pendulum clock and a weight-driven wall clock ticking in quiet rooms.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/clocks-v1/clocks-1.hushpack",
+      "sha256": "dee7fc5387c7cbe444506d3a85b13346f90200773f33c8266b40f95d9fa0edbd",
+      "size": 798725,
+      "sounds": 2,
+      "licenses": [
+        "CC BY 4.0"
+      ],
+      "minFormat": 1
+    },
+    {
       "id": "rain_and_thunder",
       "version": 1,
       "name": "Rain and thunder",

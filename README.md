@@ -8,6 +8,7 @@ screen (My sounds → Browse sound packs) and installs them from the releases of
 | Rain and thunder | Summer thunderstorm, Light rain in the woods, Rain on a window, Rain on leaves, Rain on a tent, Rain on a street |
 | Waves and rivers | Waves on a fjord, Pebble beach, River weir, Mountain river, Shower |
 | Birds, insects and fire | Morning birds, Evening forest, Pond at dusk, Cicadas, Campfire |
+| Clocks | Grandfather clock, Wall clock |
 
 All sounds are field recordings from [Wikimedia Commons](https://commons.wikimedia.org/) in the public domain or
 under CC0 1.0, CC BY 3.0 or CC BY 4.0. Each pack is a `.hushpack` file: a zip archive with `manifest.json` and Opus
@@ -47,5 +48,7 @@ release and the rebuilt `index.json`.
 | Birds, insects and fire | Pond at dusk | [Nature sounds ambience in a Dordogne pond](https://commons.wikimedia.org/wiki/File%3ANature_sounds_ambience_in_a_Dordogne_pond.ogg) | Glaneur de sons | CC BY 3.0 |
 | Birds, insects and fire | Cicadas | [Cicada 20200619](https://commons.wikimedia.org/wiki/File%3ACicada_20200619.wav) | Shyamal | CC0 1.0 |
 | Birds, insects and fire | Campfire | [Campfire sound ambience](https://commons.wikimedia.org/wiki/File%3ACampfire_sound_ambience.ogg) | Glaneur de sons | CC BY 3.0 |
+| Clocks | Grandfather clock | [223959 klankbeeld pendulum-slow-ten-o-clock](https://commons.wikimedia.org/wiki/File%3A223959_klankbeeld_pendulum-slow-ten-o-clock.wav) | klankbeeld | CC BY 4.0 |
+| Clocks | Wall clock | [WWS Wallclockwithweightticking](https://commons.wikimedia.org/wiki/File%3AWWS_Wallclockwithweightticking.ogg) | Work With Sounds / Technical Museum of Slovenia | CC BY 4.0 |
 
 The scripts and pack descriptions in this repository are released under CC0 1.0.
