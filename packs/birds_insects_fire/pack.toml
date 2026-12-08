@@ -1,8 +1,8 @@
 [pack]
 id = "birds_insects_fire"
-version = 2
+version = 3
 name = "Birds, insects and fire"
-description = "Field recordings of morning birds, an evening forest, wind in a birch, a pond at dusk, cicadas and a campfire."
+description = "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
 
@@ -107,23 +107,3 @@ author = "Glaneur de sons"
 license = "CC BY 3.0"
 license_url = "https://creativecommons.org/licenses/by/3.0/"
 url = "https://commons.wikimedia.org/wiki/File%3ACampfire_sound_ambience.ogg"
-
-[[sound]]
-key = "wind_trees"
-name = "Wind in a birch"
-description = "Wind moving through the leaves of a white birch."
-group = "NATURE"
-icon = "trees"
-
-[sound.bed]
-file = "../../cache/fs_131032_wind_in_tree_white_birch.wav"
-start = 10
-length = 60
-crossfade = 4.0
-
-[sound.bed.credit]
-title = "wind in tree white birch 01.wav"
-author = "klankbeeld"
-license = "CC BY 4.0"
-license_url = "https://creativecommons.org/licenses/by/4.0/"
-url = "https://freesound.org/people/klankbeeld/sounds/131032/"

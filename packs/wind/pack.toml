@@ -1,0 +1,189 @@
+[pack]
+id = "wind"
+version = 1
+name = "Wind"
+description = "Field recordings of wind: a gentle breeze, storms, wind in trees and reeds, at a window, on a mountain and in the desert."
+author = "Hush"
+homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[[sound]]
+key = "gentle_breeze"
+name = "Gentle breeze"
+description = "A soft, steady breeze outdoors."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_181252_breeze.mp3"
+start = 10.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "a gentle breeze, wind 3"
+author = "mario1298"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/mario1298/sounds/181252/"
+
+[[sound]]
+key = "howling_wind"
+name = "Howling wind"
+description = "Wind howling around a building."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_72762_howling.mp3"
+start = 10.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "howling wind.WAV"
+author = "inchadney"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/inchadney/sounds/72762/"
+
+[[sound]]
+key = "storm_wind"
+name = "Storm wind"
+description = "Strong gusts of a storm."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_136287_storm.mp3"
+start = 10.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Storm wind.wav"
+author = "juskiddink"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/juskiddink/sounds/136287/"
+
+[[sound]]
+key = "storm_trees"
+name = "Storm in the trees"
+description = "Storm wind roaring through trees."
+group = "NATURE"
+icon = "trees"
+
+[sound.bed]
+file = "../../cache/fs_665174_storm_trees.mp3"
+start = 2.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "storm wind in trees 1638 160221_0857.wav"
+author = "klankbeeld"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/klankbeeld/sounds/665174/"
+
+[[sound]]
+key = "reed_grass"
+name = "Wind in reeds"
+description = "Wind rustling through tall reed grass."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_331999_reed_grass.mp3"
+start = 10.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "reed-grass in wind 07 151011_0818.wav"
+author = "klankbeeld"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/klankbeeld/sounds/331999/"
+
+[[sound]]
+key = "window_whistle"
+name = "Wind at the window"
+description = "Wind whistling through a kitchen window, heard from inside."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_452530_window_whistle.mp3"
+start = 20.0
+length = 60.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "wind whistle kitchen window whiny low2 different angle.flac"
+author = "kyles"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/kyles/sounds/452530/"
+
+[[sound]]
+key = "mountain_wind"
+name = "Mountain wind"
+description = "Wind blowing up a mountainside."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_437514_mountain.mp3"
+start = 10.0
+length = 60.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Doi bo ambi 02 wind up mountain.wav"
+author = "fundamental_harmonics"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/fundamental_harmonics/sounds/437514/"
+
+[[sound]]
+key = "desert_cliff"
+name = "Desert cliff"
+description = "Wind humming in a post on a cliff in the Atacama desert."
+group = "NATURE"
+icon = "wind"
+
+[sound.bed]
+file = "../../cache/fs_147588_post_cliff.mp3"
+start = 30.0
+length = 60.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Post vibrating in the wind, on the top of the cliff (Desert of Chile)"
+author = "felix.blume"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/felix.blume/sounds/147588/"
+
+[[sound]]
+key = "birch"
+name = "Wind in a birch"
+description = "Wind moving through the leaves of a white birch."
+group = "NATURE"
+icon = "trees"
+
+[sound.bed]
+file = "../../cache/fs_131032_wind_in_tree_white_birch.wav"
+start = 10
+length = 60
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "wind in tree white birch 01.wav"
+author = "klankbeeld"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/klankbeeld/sounds/131032/"

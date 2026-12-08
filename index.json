@@ -3,31 +3,30 @@
   "packs": [
     {
       "id": "birds_insects_fire",
-      "version": 2,
+      "version": 3,
       "name": "Birds, insects and fire",
-      "description": "Field recordings of morning birds, an evening forest, wind in a birch, a pond at dusk, cicadas and a campfire.",
+      "description": "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v2/birds_insects_fire-2.hushpack",
-      "sha256": "48d70ebbff9037505b44e5bf9996b309a4c929b6bf5f55a0704c48cd4705ddb9",
-      "size": 3018119,
-      "sounds": 6,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v3/birds_insects_fire-3.hushpack",
+      "sha256": "3ecbb05d08f0b91ad50f907250a0404f65b75b569a2107a9192a56ef80a38b85",
+      "size": 2480143,
+      "sounds": 5,
       "licenses": [
         "CC0 1.0",
-        "CC BY 3.0",
-        "CC BY 4.0"
+        "CC BY 3.0"
       ],
       "minFormat": 1
     },
     {
       "id": "indoors",
-      "version": 1,
+      "version": 2,
       "name": "Indoors",
-      "description": "Recordings of two ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
+      "description": "Recordings of six ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v1/indoors-1.hushpack",
-      "sha256": "16422a1aac0a9c548eba69b6ff7d4d0780ec2efedbce15fbed0139ecf5c97ab1",
-      "size": 3117411,
-      "sounds": 6,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v2/indoors-2.hushpack",
+      "sha256": "5287e80abd68d8c6ddda5ac3138433917ea604213f962408d42d5657cc64f9da",
+      "size": 4849310,
+      "sounds": 10,
       "licenses": [
         "CC BY 4.0",
         "CC0 1.0"
@@ -67,6 +66,22 @@
         "Public domain",
         "CC BY 4.0",
         "CC0 1.0"
+      ],
+      "minFormat": 1
+    },
+    {
+      "id": "wind",
+      "version": 1,
+      "name": "Wind",
+      "description": "Field recordings of wind: a gentle breeze, storms, wind in trees and reeds, at a window, on a mountain and in the desert.",
+      "author": "Hush",
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/wind-v1/wind-1.hushpack",
+      "sha256": "4db463e45ce411fb3e514c2b6771ba5f145faaff9c10c74dc7f368a2a9865b8c",
+      "size": 4514991,
+      "sounds": 9,
+      "licenses": [
+        "CC0 1.0",
+        "CC BY 4.0"
       ],
       "minFormat": 1
     }

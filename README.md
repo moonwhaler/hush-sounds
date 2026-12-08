@@ -7,8 +7,9 @@ screen (My sounds → Browse sound packs) and installs them from the releases of
 | --- | --- |
 | Rain and thunder | Summer thunderstorm, Light rain in the woods, Rain on a window, Rain on leaves, Rain on a tent, Rain on a street |
 | Waves, rivers and waterfalls | Waves on a fjord, Pebble beach, River weir, Mountain river, Waterfall, Shower |
-| Birds, insects and fire | Morning birds, Evening forest, Wind in a birch, Pond at dusk, Cicadas, Campfire |
-| Indoors | Grandfather clock, Wall clock, Fan, Washing machine, Cat purring, Train carriage |
+| Birds, insects and fire | Morning birds, Evening forest, Pond at dusk, Cicadas, Campfire |
+| Indoors | Grandfather clock, Wall clock, Pendulum clock, Kitchen clock, Mantel clock, Alarm clock, Fan, Washing machine, Cat purring, Train carriage |
+| Wind | Gentle breeze, Howling wind, Storm wind, Storm in the trees, Wind in reeds, Wind at the window, Mountain wind, Desert cliff, Wind in a birch |
 
 All sounds are field recordings from [Wikimedia Commons](https://commons.wikimedia.org/) and
 [Freesound](https://freesound.org/) in the public domain or under CC0 1.0, CC BY 3.0 or CC BY 4.0. Each pack is a
@@ -25,8 +26,9 @@ python3 build.py ../hush              # writes build/<id>-<version>.hushpack and
 ```
 
 The Freesound recordings are downloaded by hand from the pages in the credits, while logged in to Freesound, and
-stored in `cache/` under the file names their `pack.toml` uses (`fs_<id>_<name>`, without metadata). The files of
-Fan, Washing machine and Cat purring are Freesound's high-quality MP3 previews.
+stored in `cache/` under the file names their `pack.toml` uses (`fs_<id>_<name>`, without metadata). Waterfall, Wind in a
+birch and Train carriage use the original files; the other Freesound recordings use Freesound's high-quality MP3
+previews.
 
 `packs/<id>/pack.toml` describes a pack in the format of the app's `tools/sounds/README.md`. Every pack is
 published as a release tagged `<id>-v<version>` with `<id>-<version>.hushpack` as its asset; `index.json` points
@@ -56,10 +58,22 @@ release and the rebuilt `index.json`.
 | Indoors | Grandfather clock | [223959 klankbeeld pendulum-slow-ten-o-clock](https://commons.wikimedia.org/wiki/File%3A223959_klankbeeld_pendulum-slow-ten-o-clock.wav) | klankbeeld | CC BY 4.0 |
 | Indoors | Wall clock | [WWS Wallclockwithweightticking](https://commons.wikimedia.org/wiki/File%3AWWS_Wallclockwithweightticking.ogg) | Work With Sounds / Technical Museum of Slovenia | CC BY 4.0 |
 | Waves, rivers and waterfalls | Waterfall | [Waterfall](https://freesound.org/people/saralana/sounds/559203/) | saralana | CC0 1.0 |
-| Birds, insects and fire | Wind in a birch | [wind in tree white birch 01.wav](https://freesound.org/people/klankbeeld/sounds/131032/) | klankbeeld | CC BY 4.0 |
+| Wind | Wind in a birch | [wind in tree white birch 01.wav](https://freesound.org/people/klankbeeld/sounds/131032/) | klankbeeld | CC BY 4.0 |
 | Indoors | Fan | [Electric Fan 01](https://freesound.org/people/unfa/sounds/170870/) | unfa | CC0 1.0 |
 | Indoors | Washing machine | [washing machine washing 1](https://freesound.org/people/Ama_Dis/sounds/156397/) | Ama_Dis | CC BY 4.0 |
 | Indoors | Cat purring | [Cat purring .wav](https://freesound.org/people/pickleparade/sounds/262955/) | pickleparade | CC0 1.0 |
 | Indoors | Train carriage | [Train interior ambiance](https://freesound.org/people/VlatkoBlazek/sounds/322885/) | VlatkoBlazek | CC BY 4.0 |
+| Indoors | Pendulum clock | [Old pendulum clock.wav](https://freesound.org/people/Martineerok/sounds/164080/) | Martineerok | CC0 1.0 |
+| Indoors | Kitchen clock | [Kitchen Wall Clock Ticking 2](https://freesound.org/people/giddster/sounds/434841/) | giddster | CC0 1.0 |
+| Indoors | Mantel clock | [Antique Mantel Clock Ticking](https://freesound.org/people/Slats2U/sounds/788501/) | Slats2U | CC BY 4.0 |
+| Indoors | Alarm clock | [Mechanical alarm clock is ticking (SLAVA).wav](https://freesound.org/people/ST303/sounds/171043/) | ST303 | CC0 1.0 |
+| Wind | Gentle breeze | [a gentle breeze, wind 3](https://freesound.org/people/mario1298/sounds/181252/) | mario1298 | CC0 1.0 |
+| Wind | Howling wind | [howling wind.WAV](https://freesound.org/people/inchadney/sounds/72762/) | inchadney | CC BY 4.0 |
+| Wind | Storm wind | [Storm wind.wav](https://freesound.org/people/juskiddink/sounds/136287/) | juskiddink | CC BY 4.0 |
+| Wind | Storm in the trees | [storm wind in trees 1638 160221_0857.wav](https://freesound.org/people/klankbeeld/sounds/665174/) | klankbeeld | CC BY 4.0 |
+| Wind | Wind in reeds | [reed-grass in wind 07 151011_0818.wav](https://freesound.org/people/klankbeeld/sounds/331999/) | klankbeeld | CC BY 4.0 |
+| Wind | Wind at the window | [wind whistle kitchen window whiny low2 different angle.flac](https://freesound.org/people/kyles/sounds/452530/) | kyles | CC0 1.0 |
+| Wind | Mountain wind | [Doi bo ambi 02 wind up mountain.wav](https://freesound.org/people/fundamental_harmonics/sounds/437514/) | fundamental_harmonics | CC BY 4.0 |
+| Wind | Desert cliff | [Post vibrating in the wind, on the top of the cliff (Desert of Chile)](https://freesound.org/people/felix.blume/sounds/147588/) | felix.blume | CC0 1.0 |
 
 The scripts and pack descriptions in this repository are released under CC0 1.0.

@@ -1,8 +1,8 @@
 [pack]
 id = "indoors"
-version = 1
+version = 2
 name = "Indoors"
-description = "Recordings of two ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
+description = "Recordings of six ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
 
@@ -47,6 +47,91 @@ author = "Work With Sounds / Technical Museum of Slovenia"
 license = "CC BY 4.0"
 license_url = "https://creativecommons.org/licenses/by/4.0/"
 url = "https://commons.wikimedia.org/wiki/File%3AWWS_Wallclockwithweightticking.ogg"
+
+[[sound]]
+key = "pendulum_clock"
+name = "Pendulum clock"
+description = "An old pendulum clock ticking at a steady pace."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/fs_164080_old_pendulum.mp3"
+start = 0.625
+length = 58.750
+crossfade = 0.175
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Old pendulum clock.wav"
+author = "Martineerok"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/Martineerok/sounds/164080/"
+
+[[sound]]
+key = "kitchen_clock"
+name = "Kitchen clock"
+description = "A wall clock ticking once a second in a kitchen."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/fs_434841_kitchen_clock.mp3"
+start = 1.213
+length = 59.998
+crossfade = 0.300
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Kitchen Wall Clock Ticking 2"
+author = "giddster"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/giddster/sounds/434841/"
+
+[[sound]]
+key = "mantel_clock"
+name = "Mantel clock"
+description = "An antique clock ticking on a mantelpiece."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/fs_788501_mantel_clock.mp3"
+start = 5.852
+length = 59.719
+crossfade = 0.131
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Antique Mantel Clock Ticking"
+author = "Slats2U"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/Slats2U/sounds/788501/"
+
+[[sound]]
+key = "alarm_clock"
+name = "Alarm clock"
+description = "A small mechanical alarm clock ticking quickly."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/fs_171043_alarm_clock.mp3"
+start = 10.001
+length = 59.983
+crossfade = 0.133
+gain_db = -4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Mechanical alarm clock is ticking (SLAVA).wav"
+author = "ST303"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/ST303/sounds/171043/"
 
 [[sound]]
 key = "fan"
