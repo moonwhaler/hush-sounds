@@ -1,6 +1,6 @@
 [pack]
 id = "waves_and_rivers"
-version = 3
+version = 4
 name = "Waves, rivers and waterfalls"
 description = "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall, a shower and a frozen lake."
 author = "Hush"
@@ -111,7 +111,7 @@ key = "shower"
 name = "Shower"
 description = "Water running in a shower."
 group = "HOME"
-icon = "rain"
+icon = "shower"
 
 [sound.translations.de]
 name = "Dusche"
@@ -159,6 +159,7 @@ key = "frozen_lake"
 name = "Frozen lake"
 description = "Ice singing and cracking on a frozen lake in the mountains."
 group = "WATER"
+icon = "ice"
 
 [sound.translations.de]
 name = "Zugefrorener See"

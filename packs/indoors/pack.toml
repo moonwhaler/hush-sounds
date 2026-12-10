@@ -1,6 +1,6 @@
 [pack]
 id = "indoors"
-version = 4
+version = 5
 name = "Indoors"
 description = "Recordings of nine ticking clocks, a heartbeat, a fireplace, a pencil on paper, a fan, a washing machine, a purring cat, a train carriage and a city street at night."
 author = "Hush"
@@ -140,7 +140,7 @@ key = "alarm_clock"
 name = "Alarm clock"
 description = "A small mechanical alarm clock ticking quickly."
 group = "HOME"
-icon = "clock"
+icon = "alarm_clock"
 
 [sound.translations.de]
 name = "Wecker"
@@ -338,6 +338,7 @@ key = "heartbeat"
 name = "Heartbeat"
 description = "A calm heartbeat, recorded through a stethoscope."
 group = "HOME"
+icon = "heart"
 
 [sound.translations.de]
 name = "Herzschlag"
@@ -386,6 +387,7 @@ key = "pencil"
 name = "Pencil on paper"
 description = "A pencil writing on paper, close up."
 group = "HOME"
+icon = "pencil"
 
 [sound.translations.de]
 name = "Bleistift auf Papier"
