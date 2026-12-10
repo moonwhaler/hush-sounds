@@ -19,14 +19,14 @@
     },
     {
       "id": "indoors",
-      "version": 2,
+      "version": 3,
       "name": "Indoors",
-      "description": "Recordings of six ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
+      "description": "Recordings of seven ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v2/indoors-2.hushpack",
-      "sha256": "5287e80abd68d8c6ddda5ac3138433917ea604213f962408d42d5657cc64f9da",
-      "size": 4849310,
-      "sounds": 10,
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v3/indoors-3.hushpack",
+      "sha256": "74465464618b5bfbb33e7dbf0ba584f4790457d6c914bbba7a523819844786a6",
+      "size": 4911330,
+      "sounds": 11,
       "licenses": [
         "CC BY 4.0",
         "CC0 1.0"

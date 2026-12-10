@@ -1,8 +1,8 @@
 [pack]
 id = "indoors"
-version = 2
+version = 3
 name = "Indoors"
-description = "Recordings of six ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
+description = "Recordings of seven ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
 
@@ -132,6 +132,27 @@ author = "ST303"
 license = "CC0 1.0"
 license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
 url = "https://freesound.org/people/ST303/sounds/171043/"
+
+[[sound]]
+key = "longcase_clock"
+name = "Longcase clock"
+description = "A longcase clock with a deep, heavy tick once a second."
+group = "HOME"
+icon = "clock"
+
+[sound.bed]
+file = "../../cache/fs_856170_ominous_grandfather_clock.mp3"
+start = 0.5
+length = 6.0
+crossfade = 0.1
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Ominous Grandfather Clock Pendulum Ticking"
+author = "brktkrgll"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/brktkrgll/sounds/856170/"
 
 [[sound]]
 key = "fan"

@@ -8,7 +8,7 @@ screen (My sounds → Browse sound packs) and installs them from the releases of
 | Rain and thunder | Summer thunderstorm, Light rain in the woods, Rain on a window, Rain on leaves, Rain on a tent, Rain on a street |
 | Waves, rivers and waterfalls | Waves on a fjord, Pebble beach, River weir, Mountain river, Waterfall, Shower |
 | Birds, insects and fire | Morning birds, Evening forest, Pond at dusk, Cicadas, Campfire |
-| Indoors | Grandfather clock, Wall clock, Pendulum clock, Kitchen clock, Mantel clock, Alarm clock, Fan, Washing machine, Cat purring, Train carriage |
+| Indoors | Grandfather clock, Wall clock, Pendulum clock, Kitchen clock, Mantel clock, Alarm clock, Longcase clock, Fan, Washing machine, Cat purring, Train carriage |
 | Wind | Gentle breeze, Howling wind, Storm wind, Storm in the trees, Wind in reeds, Wind at the window, Mountain wind, Desert cliff, Wind in a birch |
 
 All sounds are field recordings from [Wikimedia Commons](https://commons.wikimedia.org/) and
@@ -27,7 +27,7 @@ python3 build.py ../hush              # writes build/<id>-<version>.hushpack and
 
 The Freesound recordings are downloaded by hand from the pages in the credits, while logged in to Freesound, and
 stored in `cache/` under the file names their `pack.toml` uses (`fs_<id>_<name>`, without metadata). Waterfall, Wind in a
-birch and Train carriage use the original files; the other Freesound recordings use Freesound's high-quality MP3
+birch, Train carriage and Longcase clock use the original files; the other Freesound recordings use Freesound's high-quality MP3
 previews.
 
 `packs/<id>/pack.toml` describes a pack in the format of the app's `tools/sounds/README.md`. Every pack is
@@ -67,6 +67,7 @@ release and the rebuilt `index.json`.
 | Indoors | Kitchen clock | [Kitchen Wall Clock Ticking 2](https://freesound.org/people/giddster/sounds/434841/) | giddster | CC0 1.0 |
 | Indoors | Mantel clock | [Antique Mantel Clock Ticking](https://freesound.org/people/Slats2U/sounds/788501/) | Slats2U | CC BY 4.0 |
 | Indoors | Alarm clock | [Mechanical alarm clock is ticking (SLAVA).wav](https://freesound.org/people/ST303/sounds/171043/) | ST303 | CC0 1.0 |
+| Indoors | Longcase clock | [Ominous Grandfather Clock Pendulum Ticking](https://freesound.org/people/brktkrgll/sounds/856170/) | brktkrgll | CC0 1.0 |
 | Wind | Gentle breeze | [a gentle breeze, wind 3](https://freesound.org/people/mario1298/sounds/181252/) | mario1298 | CC0 1.0 |
 | Wind | Howling wind | [howling wind.WAV](https://freesound.org/people/inchadney/sounds/72762/) | inchadney | CC BY 4.0 |
 | Wind | Storm wind | [Storm wind.wav](https://freesound.org/people/juskiddink/sounds/136287/) | juskiddink | CC BY 4.0 |
