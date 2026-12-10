@@ -5,11 +5,11 @@ screen (My sounds → Browse sound packs) and installs them from the releases of
 
 | Pack | Sounds |
 | --- | --- |
-| Rain and thunder | Summer thunderstorm, Light rain in the woods, Rain on a window, Rain on leaves, Rain on a tent, Rain on a street |
-| Waves, rivers and waterfalls | Waves on a fjord, Pebble beach, River weir, Mountain river, Waterfall, Shower |
-| Birds, insects and fire | Morning birds, Evening forest, Pond at dusk, Cicadas, Campfire |
-| Indoors | Grandfather clock, Wall clock, Pendulum clock, Kitchen clock, Mantel clock, Alarm clock, Longcase clock, Fan, Washing machine, Cat purring, Train carriage |
-| Wind | Gentle breeze, Howling wind, Storm wind, Storm in the trees, Wind in reeds, Wind at the window, Mountain wind, Desert cliff, Wind in a birch |
+| Rain and thunder | Summer thunderstorm, Light rain in the woods, Rain on a window, Rain on leaves, Rain on a tent, Rain on a street, Passing thunder |
+| Waves, rivers and waterfalls | Waves on a fjord, Pebble beach, River weir, Mountain river, Waterfall, Shower, Frozen lake |
+| Birds, insects and fire | Morning birds, Evening forest, Pond at dusk, Cicadas, Campfire, Spring birds, Winter forest, Forest walk |
+| Indoors | Grandfather clock, Wall clock, Pendulum clock, Kitchen clock, Mantel clock, Alarm clock, Longcase clock, Small clock, Living room clock, Heartbeat, Fireplace, Pencil on paper, Fan, Washing machine, Cat purring, Train carriage, City street at night |
+| Wind | Gentle breeze, Howling wind, Storm wind, Storm in the trees, Wind in reeds, Wind at the window, Mountain wind, Desert cliff, Wind in a birch, Wind in pines, Wind chimes |
 
 All sounds are field recordings from [Wikimedia Commons](https://commons.wikimedia.org/) and
 [Freesound](https://freesound.org/) in the public domain or under CC0 1.0, CC BY 3.0 or CC BY 4.0. Each pack is a
@@ -26,11 +26,13 @@ python3 build.py ../hush              # writes build/<id>-<version>.hushpack and
 ```
 
 The Freesound recordings are downloaded by hand from the pages in the credits, while logged in to Freesound, and
-stored in `cache/` under the file names their `pack.toml` uses (`fs_<id>_<name>`, without metadata). Waterfall, Wind in a
-birch, Train carriage and Longcase clock use the original files; the other Freesound recordings use Freesound's high-quality MP3
-previews.
+stored in `cache/` under the file names their `pack.toml` uses (`fs_<id>_<name>`, without metadata). Pendulum clock,
+Kitchen clock, Mantel clock, Alarm clock, Fan, Washing machine, Cat purring, Gentle breeze, Howling wind, Storm wind,
+Storm in the trees, Wind in reeds, Wind at the window, Mountain wind and Desert cliff use Freesound's high-quality MP3
+previews; the other Freesound recordings use the original files.
 
-`packs/<id>/pack.toml` describes a pack in the format of the app's `tools/sounds/README.md`. Every pack is
+`packs/<id>/pack.toml` describes a pack in the format of the app's `tools/sounds/README.md`, with names and
+descriptions in English and German. Every pack is
 published as a release tagged `<id>-v<version>` with `<id>-<version>.hushpack` as its asset; `index.json` points
 to these assets and holds their SHA-256. A new version of a pack needs a higher `version` in its `pack.toml`, a new
 release and the rebuilt `index.json`.
@@ -76,5 +78,18 @@ release and the rebuilt `index.json`.
 | Wind | Wind at the window | [wind whistle kitchen window whiny low2 different angle.flac](https://freesound.org/people/kyles/sounds/452530/) | kyles | CC0 1.0 |
 | Wind | Mountain wind | [Doi bo ambi 02 wind up mountain.wav](https://freesound.org/people/fundamental_harmonics/sounds/437514/) | fundamental_harmonics | CC BY 4.0 |
 | Wind | Desert cliff | [Post vibrating in the wind, on the top of the cliff (Desert of Chile)](https://freesound.org/people/felix.blume/sounds/147588/) | felix.blume | CC0 1.0 |
+| Birds, insects and fire | Spring birds | [Birds Singing 03.wav](https://freesound.org/people/DCPoke/sounds/387978/) | DCPoke | CC0 1.0 |
+| Birds, insects and fire | Winter forest | [forest_ambience_copake_winter_1.aif](https://freesound.org/people/markb/sounds/95403/) | markb | CC BY 4.0 |
+| Birds, insects and fire | Forest walk | [Walking_In_The_Forest](https://freesound.org/people/nathanaelsams/sounds/162620/) | nathanaelsams | CC0 1.0 |
+| Rain and thunder | Passing thunder | [Rain and Thunder 4](https://freesound.org/people/FlatHill/sounds/237729/) | FlatHill | CC0 1.0 |
+| Waves, rivers and waterfalls | Frozen lake | [Lake Wars_extract.aif](https://freesound.org/people/Angel_Perez_Grandi/sounds/47201/) | Angel_Perez_Grandi | CC BY 4.0 |
+| Indoors | Small clock | [Ticking Clock, A.wav](https://freesound.org/people/InspectorJ/sounds/343130/) | InspectorJ | CC BY 4.0 |
+| Indoors | Living room clock | [Wall Clock Ticking.wav](https://freesound.org/people/straget/sounds/405423/) | straget | CC BY 4.0 |
+| Indoors | Heartbeat | [Heart Beat](https://freesound.org/people/thenudo/sounds/146765/) | thenudo | CC0 1.0 |
+| Indoors | Fireplace | [FIREPLACE](https://freesound.org/people/leosalom/sounds/234288/) | leosalom | CC BY 3.0 |
+| Indoors | Pencil on paper | [Pencil, Writing, Close, A.wav](https://freesound.org/people/InspectorJ/sounds/398271/) | InspectorJ | CC BY 4.0 |
+| Indoors | City street at night | [Ambience, London Street, A.wav](https://freesound.org/people/InspectorJ/sounds/398159/) | InspectorJ | CC BY 4.0 |
+| Wind | Wind in pines | [Wind 2.mp3](https://freesound.org/people/FunWithSound/sounds/390740/) | FunWithSound | CC0 1.0 |
+| Wind | Wind chimes | [Wind Chimes, A.wav](https://freesound.org/people/InspectorJ/sounds/353194/) | InspectorJ | CC BY 4.0 |
 
 The scripts and pack descriptions in this repository are released under CC0 1.0.

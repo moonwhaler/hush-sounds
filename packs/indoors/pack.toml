@@ -1,10 +1,14 @@
 [pack]
 id = "indoors"
-version = 3
+version = 4
 name = "Indoors"
-description = "Recordings of seven ticking clocks, a fan, a washing machine, a purring cat and a train carriage."
+description = "Recordings of nine ticking clocks, a heartbeat, a fireplace, a pencil on paper, a fan, a washing machine, a purring cat, a train carriage and a city street at night."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[pack.translations.de]
+name = "Drinnen"
+description = "Aufnahmen von neun tickenden Uhren, einem Herzschlag, einem Kaminfeuer, einem Bleistift auf Papier, einem Ventilator, einer Waschmaschine, einer schnurrenden Katze, einer Zugfahrt und einer Großstadtstraße bei Nacht."
 
 [[sound]]
 key = "grandfather_clock"
@@ -12,6 +16,10 @@ name = "Grandfather clock"
 description = "A large pendulum clock ticking slowly in a quiet room."
 group = "HOME"
 icon = "clock"
+
+[sound.translations.de]
+name = "Standuhr"
+description = "Eine große Pendeluhr tickt langsam in einem stillen Raum."
 
 [sound.bed]
 file = "../../cache/223959_klankbeeld_pendulum_slow_ten_o_clock.wav"
@@ -34,6 +42,10 @@ description = "A weight-driven wall clock in a wooden case."
 group = "HOME"
 icon = "clock"
 
+[sound.translations.de]
+name = "Wanduhr"
+description = "Eine Wanduhr mit Gewichten in einem Holzgehäuse."
+
 [sound.bed]
 file = "../../cache/wws_wallclockwithweightticking.ogg"
 start = 1.306
@@ -54,6 +66,10 @@ name = "Pendulum clock"
 description = "An old pendulum clock ticking at a steady pace."
 group = "HOME"
 icon = "clock"
+
+[sound.translations.de]
+name = "Pendeluhr"
+description = "Eine alte Pendeluhr tickt in gleichmäßigem Takt."
 
 [sound.bed]
 file = "../../cache/fs_164080_old_pendulum.mp3"
@@ -76,6 +92,10 @@ description = "A wall clock ticking once a second in a kitchen."
 group = "HOME"
 icon = "clock"
 
+[sound.translations.de]
+name = "Küchenuhr"
+description = "Eine Wanduhr tickt einmal pro Sekunde in einer Küche."
+
 [sound.bed]
 file = "../../cache/fs_434841_kitchen_clock.mp3"
 start = 1.213
@@ -97,6 +117,10 @@ description = "An antique clock ticking on a mantelpiece."
 group = "HOME"
 icon = "clock"
 
+[sound.translations.de]
+name = "Kaminuhr"
+description = "Eine antike Uhr tickt auf einem Kaminsims."
+
 [sound.bed]
 file = "../../cache/fs_788501_mantel_clock.mp3"
 start = 5.852
@@ -117,6 +141,10 @@ name = "Alarm clock"
 description = "A small mechanical alarm clock ticking quickly."
 group = "HOME"
 icon = "clock"
+
+[sound.translations.de]
+name = "Wecker"
+description = "Ein kleiner mechanischer Wecker tickt schnell."
 
 [sound.bed]
 file = "../../cache/fs_171043_alarm_clock.mp3"
@@ -140,6 +168,10 @@ description = "A longcase clock with a deep, heavy tick once a second."
 group = "HOME"
 icon = "clock"
 
+[sound.translations.de]
+name = "Schwere Standuhr"
+description = "Eine Standuhr mit tiefem, schwerem Ticken einmal pro Sekunde."
+
 [sound.bed]
 file = "../../cache/fs_856170_ominous_grandfather_clock.mp3"
 start = 0.5
@@ -155,11 +187,66 @@ license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
 url = "https://freesound.org/people/brktkrgll/sounds/856170/"
 
 [[sound]]
+key = "small_clock"
+name = "Small clock"
+description = "A small clock ticking once a second, close up."
+group = "HOME"
+icon = "clock"
+
+[sound.translations.de]
+name = "Kleine Uhr"
+description = "Eine kleine Uhr tickt einmal pro Sekunde, aus der Nähe."
+
+[sound.bed]
+file = "../../cache/fs_343130_small_clock.wav"
+start = 0.0
+length = 8.0
+crossfade = 0.05
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Ticking Clock, A.wav"
+author = "InspectorJ"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/InspectorJ/sounds/343130/"
+
+[[sound]]
+key = "living_room_clock"
+name = "Living room clock"
+description = "A wall clock ticking close up, with rain outside the house."
+group = "HOME"
+icon = "clock"
+
+[sound.translations.de]
+name = "Wohnzimmeruhr"
+description = "Eine Wanduhr tickt aus der Nähe, draußen regnet es."
+
+[sound.bed]
+file = "../../cache/fs_405423_wall_clock_tv_room.wav"
+start = 1.0
+length = 58.0
+crossfade = 0.2
+gain_db = -4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Wall Clock Ticking.wav"
+author = "straget"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/straget/sounds/405423/"
+
+[[sound]]
 key = "fan"
 name = "Fan"
 description = "An electric fan running."
 group = "HOME"
 icon = "fan"
+
+[sound.translations.de]
+name = "Ventilator"
+description = "Ein elektrischer Ventilator läuft."
 
 [sound.bed]
 file = "../../cache/fs_170870_electric_fan.mp3"
@@ -181,6 +268,10 @@ description = "A washing machine during its wash cycle."
 group = "HOME"
 icon = "laundry"
 
+[sound.translations.de]
+name = "Waschmaschine"
+description = "Eine Waschmaschine beim Waschgang."
+
 [sound.bed]
 file = "../../cache/fs_156397_washing_machine.mp3"
 start = 10
@@ -200,6 +291,10 @@ name = "Cat purring"
 description = "A cat purring contentedly."
 group = "HOME"
 icon = "cat"
+
+[sound.translations.de]
+name = "Schnurrende Katze"
+description = "Eine Katze schnurrt zufrieden."
 
 [sound.bed]
 file = "../../cache/fs_262955_cat_purring.mp3"
@@ -221,6 +316,10 @@ description = "Inside a moving train carriage."
 group = "PLACES"
 icon = "train"
 
+[sound.translations.de]
+name = "Im Zug"
+description = "Im Inneren eines fahrenden Zugwagens."
+
 [sound.bed]
 file = "../../cache/fs_322885_train_interior_ambiance.wav"
 start = 10
@@ -233,3 +332,99 @@ author = "VlatkoBlazek"
 license = "CC BY 4.0"
 license_url = "https://creativecommons.org/licenses/by/4.0/"
 url = "https://freesound.org/people/VlatkoBlazek/sounds/322885/"
+
+[[sound]]
+key = "heartbeat"
+name = "Heartbeat"
+description = "A calm heartbeat, recorded through a stethoscope."
+group = "HOME"
+
+[sound.translations.de]
+name = "Herzschlag"
+description = "Ein ruhiger Herzschlag, aufgenommen mit einem Stethoskop."
+
+[sound.bed]
+file = "../../cache/fs_146765_heart_beat.mp3"
+start = 0.8
+length = 31.562
+crossfade = 0.15
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Heart Beat"
+author = "thenudo"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/thenudo/sounds/146765/"
+
+[[sound]]
+key = "fireplace"
+name = "Fireplace"
+description = "A wood fire crackling in a fireplace."
+group = "HOME"
+icon = "campfire"
+
+[sound.translations.de]
+name = "Kaminfeuer"
+description = "Ein Holzfeuer knistert in einem Kamin."
+
+[sound.bed]
+file = "../../cache/fs_234288_fireplace.wav"
+start = 0.5
+length = 24.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "FIREPLACE"
+author = "leosalom"
+license = "CC BY 3.0"
+license_url = "https://creativecommons.org/licenses/by/3.0/"
+url = "https://freesound.org/people/leosalom/sounds/234288/"
+
+[[sound]]
+key = "pencil"
+name = "Pencil on paper"
+description = "A pencil writing on paper, close up."
+group = "HOME"
+
+[sound.translations.de]
+name = "Bleistift auf Papier"
+description = "Ein Bleistift schreibt auf Papier, aus der Nähe."
+
+[sound.bed]
+file = "../../cache/fs_398271_pencil_writing.wav"
+start = 0.3
+length = 10.0
+crossfade = 2.2
+gain_db = -4.0
+
+[sound.bed.credit]
+title = "Pencil, Writing, Close, A.wav"
+author = "InspectorJ"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/InspectorJ/sounds/398271/"
+
+[[sound]]
+key = "city_street"
+name = "City street at night"
+description = "Pedestrians passing on a London street at night."
+group = "PLACES"
+icon = "traffic"
+
+[sound.translations.de]
+name = "Großstadtstraße bei Nacht"
+description = "Fußgänger auf einer Londoner Straße bei Nacht."
+
+[sound.bed]
+file = "../../cache/fs_398159_london_street.wav"
+start = 0.5
+length = 36.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Ambience, London Street, A.wav"
+author = "InspectorJ"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/InspectorJ/sounds/398159/"

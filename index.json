@@ -3,46 +3,66 @@
   "packs": [
     {
       "id": "birds_insects_fire",
-      "version": 3,
+      "version": 4,
       "name": "Birds, insects and fire",
-      "description": "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire.",
+      "description": "Field recordings of morning and spring birds, an evening and a winter forest, a forest walk, a pond at dusk, cicadas and a campfire.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v3/birds_insects_fire-3.hushpack",
-      "sha256": "3ecbb05d08f0b91ad50f907250a0404f65b75b569a2107a9192a56ef80a38b85",
-      "size": 2480143,
-      "sounds": 5,
+      "translations": {
+        "de": {
+          "name": "Vögel, Insekten und Feuer",
+          "description": "Feldaufnahmen von Vögeln am Morgen und im Frühling, einem Wald am Abend und im Winter, einem Waldspaziergang, einem Teich in der Dämmerung, Zikaden und einem Lagerfeuer."
+        }
+      },
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/birds_insects_fire-v4/birds_insects_fire-4.hushpack",
+      "sha256": "88a2bfa0524ce6df8c4085c3b2250aac3d42d77c30777276778568ce41713d95",
+      "size": 3337442,
+      "sounds": 8,
       "licenses": [
+        "CC0 1.0",
+        "CC BY 3.0",
+        "CC BY 4.0"
+      ],
+      "minFormat": 1
+    },
+    {
+      "id": "indoors",
+      "version": 4,
+      "name": "Indoors",
+      "description": "Recordings of nine ticking clocks, a heartbeat, a fireplace, a pencil on paper, a fan, a washing machine, a purring cat, a train carriage and a city street at night.",
+      "author": "Hush",
+      "translations": {
+        "de": {
+          "name": "Drinnen",
+          "description": "Aufnahmen von neun tickenden Uhren, einem Herzschlag, einem Kaminfeuer, einem Bleistift auf Papier, einem Ventilator, einer Waschmaschine, einer schnurrenden Katze, einer Zugfahrt und einer Großstadtstraße bei Nacht."
+        }
+      },
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v4/indoors-4.hushpack",
+      "sha256": "e321c4b06b695fe2ca242b51fdc384a2e0f18e8e4df9cd730ee7be4fc51d977c",
+      "size": 6403670,
+      "sounds": 17,
+      "licenses": [
+        "CC BY 4.0",
         "CC0 1.0",
         "CC BY 3.0"
       ],
       "minFormat": 1
     },
     {
-      "id": "indoors",
-      "version": 3,
-      "name": "Indoors",
-      "description": "Recordings of seven ticking clocks, a fan, a washing machine, a purring cat and a train carriage.",
-      "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/indoors-v3/indoors-3.hushpack",
-      "sha256": "74465464618b5bfbb33e7dbf0ba584f4790457d6c914bbba7a523819844786a6",
-      "size": 4911330,
-      "sounds": 11,
-      "licenses": [
-        "CC BY 4.0",
-        "CC0 1.0"
-      ],
-      "minFormat": 1
-    },
-    {
       "id": "rain_and_thunder",
-      "version": 2,
+      "version": 3,
       "name": "Rain and thunder",
-      "description": "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms.",
+      "description": "Field recordings of rain on windows, leaves, a tent and a street, summer thunderstorms and passing thunder.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/rain_and_thunder-v2/rain_and_thunder-2.hushpack",
-      "sha256": "6dfccb1d9a5a2007e0ab5a7eba503ea3f9d0b36620fc8fa9f28234109a6e7715",
-      "size": 2916558,
-      "sounds": 6,
+      "translations": {
+        "de": {
+          "name": "Regen und Gewitter",
+          "description": "Feldaufnahmen von Regen an Fenstern, auf Blättern, einem Zelt und einer Straße, von Sommergewittern und durchziehendem Donner."
+        }
+      },
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/rain_and_thunder-v3/rain_and_thunder-3.hushpack",
+      "sha256": "cc9de71247fb73ba615ad68e66a57c87d910a38f992cbdb08ea854313d5291ea",
+      "size": 3144030,
+      "sounds": 7,
       "licenses": [
         "Public domain",
         "CC0 1.0",
@@ -53,14 +73,20 @@
     },
     {
       "id": "waves_and_rivers",
-      "version": 2,
+      "version": 3,
       "name": "Waves, rivers and waterfalls",
-      "description": "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall and a shower.",
+      "description": "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall, a shower and a frozen lake.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/waves_and_rivers-v2/waves_and_rivers-2.hushpack",
-      "sha256": "fbb43a331222252488c4bc7f43631b0df034eeae333fd0e99c4cb27ae1ffb27f",
-      "size": 2975333,
-      "sounds": 6,
+      "translations": {
+        "de": {
+          "name": "Wellen, Flüsse und Wasserfälle",
+          "description": "Feldaufnahmen von Wellen an einem Fjord und einem Kiesstrand, zwei Flüssen, einem Wasserfall, einer Dusche und einem zugefrorenen See."
+        }
+      },
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/waves_and_rivers-v3/waves_and_rivers-3.hushpack",
+      "sha256": "c5b18240b835d3cef7d4eb4a67b32f286db039ccb30f2b5bac07b799414cae25",
+      "size": 3423328,
+      "sounds": 7,
       "licenses": [
         "CC BY 3.0",
         "Public domain",
@@ -71,14 +97,20 @@
     },
     {
       "id": "wind",
-      "version": 1,
+      "version": 2,
       "name": "Wind",
-      "description": "Field recordings of wind: a gentle breeze, storms, wind in trees and reeds, at a window, on a mountain and in the desert.",
+      "description": "Field recordings of wind: a gentle breeze, storms, wind in trees, pines and reeds, at a window, on a mountain and in the desert, and wind chimes.",
       "author": "Hush",
-      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/wind-v1/wind-1.hushpack",
-      "sha256": "4db463e45ce411fb3e514c2b6771ba5f145faaff9c10c74dc7f368a2a9865b8c",
-      "size": 4514991,
-      "sounds": 9,
+      "translations": {
+        "de": {
+          "name": "Wind",
+          "description": "Feldaufnahmen von Wind: eine sanfte Brise, Stürme, Wind in Bäumen, Kiefern und Schilf, am Fenster, auf einem Berg und in der Wüste, dazu Windspiele."
+        }
+      },
+      "url": "https://github.com/moonwhaler/hush-sounds/releases/download/wind-v2/wind-2.hushpack",
+      "sha256": "b00d86312d3ad9db8c3aaa9ed3277cf4739f6f22747ea9bf545ec73add82d612",
+      "size": 5237064,
+      "sounds": 11,
       "licenses": [
         "CC0 1.0",
         "CC BY 4.0"

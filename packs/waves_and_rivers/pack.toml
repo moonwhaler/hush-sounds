@@ -1,10 +1,14 @@
 [pack]
 id = "waves_and_rivers"
-version = 2
+version = 3
 name = "Waves, rivers and waterfalls"
-description = "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall and a shower."
+description = "Field recordings of waves on a fjord and a pebble beach, two rivers, a waterfall, a shower and a frozen lake."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[pack.translations.de]
+name = "Wellen, Flüsse und Wasserfälle"
+description = "Feldaufnahmen von Wellen an einem Fjord und einem Kiesstrand, zwei Flüssen, einem Wasserfall, einer Dusche und einem zugefrorenen See."
 
 [[sound]]
 key = "fjord_waves"
@@ -12,6 +16,10 @@ name = "Waves on a fjord"
 description = "Waves breaking on a stony shore and pulling back."
 group = "WATER"
 icon = "ocean"
+
+[sound.translations.de]
+name = "Wellen am Fjord"
+description = "Wellen brechen an einem steinigen Ufer und ziehen sich zurück."
 
 [sound.bed]
 file = "../../cache/oceanwavescrushing.ogg"
@@ -33,6 +41,10 @@ description = "Small waves washing over pebbles."
 group = "WATER"
 icon = "surf"
 
+[sound.translations.de]
+name = "Kiesstrand"
+description = "Kleine Wellen spülen über Kiesel."
+
 [sound.bed]
 file = "../../cache/on_a_pebble_beach.ogg"
 start = 6.5
@@ -52,6 +64,10 @@ name = "River weir"
 description = "A river rushing over a weir."
 group = "WATER"
 icon = "stream"
+
+[sound.translations.de]
+name = "Flusswehr"
+description = "Ein Fluss rauscht über ein Wehr."
 
 [sound.bed]
 file = "../../cache/vojni_kov_3_jez_str_eda.ogg"
@@ -73,6 +89,10 @@ description = "A fast river coming down from a mountain lake."
 group = "WATER"
 icon = "stream"
 
+[sound.translations.de]
+name = "Bergfluss"
+description = "Ein schneller Fluss kommt von einem Bergsee herab."
+
 [sound.bed]
 file = "../../cache/ri_o_paria_en_nueva_florida.wav"
 start = 4.0
@@ -92,6 +112,10 @@ name = "Shower"
 description = "Water running in a shower."
 group = "HOME"
 icon = "rain"
+
+[sound.translations.de]
+name = "Dusche"
+description = "Wasser läuft in einer Dusche."
 
 [sound.bed]
 file = "../../cache/shower_sound_ambience.ogg"
@@ -113,6 +137,10 @@ description = "The full roar of a waterfall."
 group = "WATER"
 icon = "waterfall"
 
+[sound.translations.de]
+name = "Wasserfall"
+description = "Das volle Tosen eines Wasserfalls."
+
 [sound.bed]
 file = "../../cache/fs_559203_waterfall.wav"
 start = 30
@@ -125,3 +153,27 @@ author = "saralana"
 license = "CC0 1.0"
 license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
 url = "https://freesound.org/people/saralana/sounds/559203/"
+
+[[sound]]
+key = "frozen_lake"
+name = "Frozen lake"
+description = "Ice singing and cracking on a frozen lake in the mountains."
+group = "WATER"
+
+[sound.translations.de]
+name = "Zugefrorener See"
+description = "Eis singt und knackt auf einem zugefrorenen Bergsee."
+
+[sound.bed]
+file = "../../cache/fs_47201_frozen_lake.aiff"
+start = 1.0
+length = 75.0
+crossfade = 4.0
+channels = 1
+
+[sound.bed.credit]
+title = "Lake Wars_extract.aif"
+author = "Angel_Perez_Grandi"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/Angel_Perez_Grandi/sounds/47201/"

@@ -1,10 +1,14 @@
 [pack]
 id = "wind"
-version = 1
+version = 2
 name = "Wind"
-description = "Field recordings of wind: a gentle breeze, storms, wind in trees and reeds, at a window, on a mountain and in the desert."
+description = "Field recordings of wind: a gentle breeze, storms, wind in trees, pines and reeds, at a window, on a mountain and in the desert, and wind chimes."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[pack.translations.de]
+name = "Wind"
+description = "Feldaufnahmen von Wind: eine sanfte Brise, Stürme, Wind in Bäumen, Kiefern und Schilf, am Fenster, auf einem Berg und in der Wüste, dazu Windspiele."
 
 [[sound]]
 key = "gentle_breeze"
@@ -12,6 +16,10 @@ name = "Gentle breeze"
 description = "A soft, steady breeze outdoors."
 group = "NATURE"
 icon = "wind"
+
+[sound.translations.de]
+name = "Sanfte Brise"
+description = "Eine leichte, gleichmäßige Brise im Freien."
 
 [sound.bed]
 file = "../../cache/fs_181252_breeze.mp3"
@@ -33,6 +41,10 @@ description = "Wind howling around a building."
 group = "NATURE"
 icon = "wind"
 
+[sound.translations.de]
+name = "Heulender Wind"
+description = "Wind heult um ein Gebäude."
+
 [sound.bed]
 file = "../../cache/fs_72762_howling.mp3"
 start = 10.0
@@ -52,6 +64,10 @@ name = "Storm wind"
 description = "Strong gusts of a storm."
 group = "NATURE"
 icon = "wind"
+
+[sound.translations.de]
+name = "Sturmwind"
+description = "Starke Böen eines Sturms."
 
 [sound.bed]
 file = "../../cache/fs_136287_storm.mp3"
@@ -73,6 +89,10 @@ description = "Storm wind roaring through trees."
 group = "NATURE"
 icon = "trees"
 
+[sound.translations.de]
+name = "Sturm in den Bäumen"
+description = "Sturmwind braust durch Bäume."
+
 [sound.bed]
 file = "../../cache/fs_665174_storm_trees.mp3"
 start = 2.0
@@ -93,6 +113,10 @@ description = "Wind rustling through tall reed grass."
 group = "NATURE"
 icon = "wind"
 
+[sound.translations.de]
+name = "Wind im Schilf"
+description = "Wind raschelt durch hohes Schilf."
+
 [sound.bed]
 file = "../../cache/fs_331999_reed_grass.mp3"
 start = 10.0
@@ -112,6 +136,10 @@ name = "Wind at the window"
 description = "Wind whistling through a kitchen window, heard from inside."
 group = "NATURE"
 icon = "wind"
+
+[sound.translations.de]
+name = "Wind am Fenster"
+description = "Wind pfeift durch ein Küchenfenster, von drinnen gehört."
 
 [sound.bed]
 file = "../../cache/fs_452530_window_whistle.mp3"
@@ -134,6 +162,10 @@ description = "Wind blowing up a mountainside."
 group = "NATURE"
 icon = "wind"
 
+[sound.translations.de]
+name = "Bergwind"
+description = "Wind weht einen Berghang hinauf."
+
 [sound.bed]
 file = "../../cache/fs_437514_mountain.mp3"
 start = 10.0
@@ -153,6 +185,10 @@ name = "Desert cliff"
 description = "Wind humming in a post on a cliff in the Atacama desert."
 group = "NATURE"
 icon = "wind"
+
+[sound.translations.de]
+name = "Wüstenklippe"
+description = "Wind summt in einem Pfahl auf einer Klippe in der Atacama-Wüste."
 
 [sound.bed]
 file = "../../cache/fs_147588_post_cliff.mp3"
@@ -175,6 +211,10 @@ description = "Wind moving through the leaves of a white birch."
 group = "NATURE"
 icon = "trees"
 
+[sound.translations.de]
+name = "Wind in einer Birke"
+description = "Wind bewegt die Blätter einer Weißbirke."
+
 [sound.bed]
 file = "../../cache/fs_131032_wind_in_tree_white_birch.wav"
 start = 10
@@ -187,3 +227,51 @@ author = "klankbeeld"
 license = "CC BY 4.0"
 license_url = "https://creativecommons.org/licenses/by/4.0/"
 url = "https://freesound.org/people/klankbeeld/sounds/131032/"
+
+[[sound]]
+key = "wind_pines"
+name = "Wind in pines"
+description = "Gusts of wind through pine trees."
+group = "NATURE"
+icon = "trees"
+
+[sound.translations.de]
+name = "Wind in den Kiefern"
+description = "Windböen ziehen durch Kiefern."
+
+[sound.bed]
+file = "../../cache/fs_390740_wind_pines.mp3"
+start = 0.5
+length = 78.0
+crossfade = 6.0
+
+[sound.bed.credit]
+title = "Wind 2.mp3"
+author = "FunWithSound"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/FunWithSound/sounds/390740/"
+
+[[sound]]
+key = "wind_chimes"
+name = "Wind chimes"
+description = "A collection of metal wind chimes ringing together."
+group = "NATURE"
+icon = "wind"
+
+[sound.translations.de]
+name = "Windspiel"
+description = "Viele Windspiele aus Metall klingen zusammen."
+
+[sound.bed]
+file = "../../cache/fs_353194_wind_chimes.wav"
+start = 0.3
+length = 11.0
+crossfade = 3.0
+
+[sound.bed.credit]
+title = "Wind Chimes, A.wav"
+author = "InspectorJ"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/InspectorJ/sounds/353194/"

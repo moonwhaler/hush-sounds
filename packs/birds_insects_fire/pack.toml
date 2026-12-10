@@ -1,10 +1,14 @@
 [pack]
 id = "birds_insects_fire"
-version = 3
+version = 4
 name = "Birds, insects and fire"
-description = "Field recordings of morning birds, an evening forest, a pond at dusk, cicadas and a campfire."
+description = "Field recordings of morning and spring birds, an evening and a winter forest, a forest walk, a pond at dusk, cicadas and a campfire."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[pack.translations.de]
+name = "Vögel, Insekten und Feuer"
+description = "Feldaufnahmen von Vögeln am Morgen und im Frühling, einem Wald am Abend und im Winter, einem Waldspaziergang, einem Teich in der Dämmerung, Zikaden und einem Lagerfeuer."
 
 [[sound]]
 key = "morning_birds"
@@ -12,6 +16,10 @@ name = "Morning birds"
 description = "Sparrows, pigeons and other birds calling in the morning."
 group = "NATURE"
 icon = "forest"
+
+[sound.translations.de]
+name = "Vögel am Morgen"
+description = "Spatzen, Tauben und andere Vögel rufen am Morgen."
 
 [sound.bed]
 file = "../../cache/re_veil_des_oiseaux.ogg"
@@ -33,6 +41,10 @@ description = "Birdsong in a forest on a summer evening."
 group = "NATURE"
 icon = "forest"
 
+[sound.translations.de]
+name = "Wald am Abend"
+description = "Vogelgesang in einem Wald an einem Sommerabend."
+
 [sound.bed]
 file = "../../cache/waidachswald_oberschefflenz_abend_20250616_2005.ogg"
 start = 95.0
@@ -53,6 +65,10 @@ description = "Frogs and crickets at a pond in the Dordogne."
 group = "NATURE"
 icon = "frogs"
 
+[sound.translations.de]
+name = "Teich in der Dämmerung"
+description = "Frösche und Grillen an einem Teich in der Dordogne."
+
 [sound.bed]
 file = "../../cache/nature_sounds_ambience_in_a_dordogne_pond.ogg"
 start = 8.0
@@ -72,6 +88,10 @@ name = "Cicadas"
 description = "Cicadas singing in the Western Ghats."
 group = "NATURE"
 icon = "crickets"
+
+[sound.translations.de]
+name = "Zikaden"
+description = "Zikaden singen in den Westghats."
 
 [sound.bed]
 file = "../../cache/cicada_20200619.wav"
@@ -94,6 +114,10 @@ description = "A small fire crackling."
 group = "NATURE"
 icon = "campfire"
 
+[sound.translations.de]
+name = "Lagerfeuer"
+description = "Ein kleines Feuer knistert."
+
 [sound.bed]
 file = "../../cache/campfire_sound_ambience.ogg"
 start = 1.0
@@ -107,3 +131,75 @@ author = "Glaneur de sons"
 license = "CC BY 3.0"
 license_url = "https://creativecommons.org/licenses/by/3.0/"
 url = "https://commons.wikimedia.org/wiki/File%3ACampfire_sound_ambience.ogg"
+
+[[sound]]
+key = "spring_birds"
+name = "Spring birds"
+description = "Birds singing on a spring day."
+group = "NATURE"
+icon = "forest"
+
+[sound.translations.de]
+name = "Vögel im Frühling"
+description = "Vogelgesang an einem Frühlingstag."
+
+[sound.bed]
+file = "../../cache/fs_387978_birds_singing.wav"
+start = 0.5
+length = 21.3
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "Birds Singing 03.wav"
+author = "DCPoke"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/DCPoke/sounds/387978/"
+
+[[sound]]
+key = "winter_forest"
+name = "Winter forest"
+description = "Wind in the branches and a few birds in a forest in winter."
+group = "NATURE"
+icon = "trees"
+
+[sound.translations.de]
+name = "Winterwald"
+description = "Wind in den Ästen und ein paar Vögel in einem Wald im Winter."
+
+[sound.bed]
+file = "../../cache/fs_95403_winter_forest.aiff"
+start = 0.5
+length = 44.0
+crossfade = 4.0
+
+[sound.bed.credit]
+title = "forest_ambience_copake_winter_1.aif"
+author = "markb"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+url = "https://freesound.org/people/markb/sounds/95403/"
+
+[[sound]]
+key = "forest_walk"
+name = "Forest walk"
+description = "Footsteps through thick undergrowth in a forest."
+group = "NATURE"
+icon = "forest"
+
+[sound.translations.de]
+name = "Waldspaziergang"
+description = "Schritte durch dichtes Unterholz in einem Wald."
+
+[sound.bed]
+file = "../../cache/fs_162620_forest_walk.wav"
+start = 0.3
+length = 25.5
+crossfade = 3.5
+
+[sound.bed.credit]
+title = "Walking_In_The_Forest"
+author = "nathanaelsams"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/nathanaelsams/sounds/162620/"

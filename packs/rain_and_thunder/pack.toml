@@ -1,10 +1,14 @@
 [pack]
 id = "rain_and_thunder"
-version = 2
+version = 3
 name = "Rain and thunder"
-description = "Field recordings of rain on windows, leaves, a tent and a street, and summer thunderstorms."
+description = "Field recordings of rain on windows, leaves, a tent and a street, summer thunderstorms and passing thunder."
 author = "Hush"
 homepage = "https://github.com/moonwhaler/hush-sounds"
+
+[pack.translations.de]
+name = "Regen und Gewitter"
+description = "Feldaufnahmen von Regen an Fenstern, auf Blättern, einem Zelt und einer Straße, von Sommergewittern und durchziehendem Donner."
 
 [[sound]]
 key = "summer_storm"
@@ -12,6 +16,10 @@ name = "Summer thunderstorm"
 description = "Steady rain with rolling thunder after a hot day."
 group = "WATER"
 icon = "thunder"
+
+[sound.translations.de]
+name = "Sommergewitter"
+description = "Gleichmäßiger Regen mit rollendem Donner nach einem heißen Tag."
 
 [sound.bed]
 file = "../../cache/thunderstorm_after_hot_summer_day_17_minutes_01_of.ogg"
@@ -33,6 +41,10 @@ description = "Gentle rain in a forest with distant thunder."
 group = "WATER"
 icon = "rain_light"
 
+[sound.translations.de]
+name = "Leichter Regen im Wald"
+description = "Sanfter Regen in einem Wald mit fernem Donner."
+
 [sound.bed]
 file = "../../cache/light_rain_distant_thunder_july_5th_2016.wav"
 start = 11.5
@@ -52,6 +64,10 @@ name = "Rain on a window"
 description = "Rain and wind against a window pane."
 group = "WATER"
 icon = "rain_window"
+
+[sound.translations.de]
+name = "Regen am Fenster"
+description = "Regen und Wind an einer Fensterscheibe."
 
 [sound.bed]
 file = "../../cache/rain_against_the_window.ogg"
@@ -74,6 +90,10 @@ description = "Rain falling on leaves close by."
 group = "WATER"
 icon = "rain_light"
 
+[sound.translations.de]
+name = "Regen auf Blättern"
+description = "Regen fällt ganz nah auf Blätter."
+
 [sound.bed]
 file = "../../cache/rain_on_leaves_gravity_sound.wav"
 start = 4.5
@@ -93,6 +113,10 @@ name = "Rain on a tent"
 description = "Heavy summer rain drumming on a tent."
 group = "WATER"
 icon = "rain_heavy"
+
+[sound.translations.de]
+name = "Regen auf dem Zelt"
+description = "Heftiger Sommerregen trommelt auf ein Zelt."
 
 [sound.bed]
 file = "../../cache/regen_in_de_tent_soundcloud_luc_de_bruijn.ogg"
@@ -114,6 +138,10 @@ description = "Rain and thunder with cars passing on a wet road."
 group = "PLACES"
 icon = "rain_heavy"
 
+[sound.translations.de]
+name = "Regen auf der Straße"
+description = "Regen und Gewitter, Autos fahren über die nasse Straße."
+
 [sound.bed]
 file = "../../cache/uetersen_regen_und_gewitter_01.ogg"
 start = 13.5
@@ -126,3 +154,61 @@ author = "Huhu Uet"
 license = "CC BY 3.0"
 license_url = "https://creativecommons.org/licenses/by/3.0/"
 url = "https://commons.wikimedia.org/wiki/File%3AUetersen_Regen_und_Gewitter_01.ogg"
+
+[[sound]]
+key = "passing_thunder"
+name = "Passing thunder"
+description = "Steady rain with thunder rolling in now and then."
+group = "WATER"
+icon = "thunder"
+
+[sound.translations.de]
+name = "Durchziehendes Gewitter"
+description = "Gleichmäßiger Regen, ab und zu rollt Donner heran."
+
+[sound.bed]
+file = "../../cache/fs_237729_rain_and_thunder.wav"
+start = 21.0
+length = 8.5
+crossfade = 3.0
+
+[sound.bed.credit]
+title = "Rain and Thunder 4"
+author = "FlatHill"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/FlatHill/sounds/237729/"
+
+[[sound.layer]]
+min_gap = 20.0
+max_gap = 60.0
+min_gain_db = -6.0
+max_gain_db = -2.0
+max_pan = 0.3
+max_overlap = 1
+
+[[sound.layer.clip]]
+file = "../../cache/fs_237729_rain_and_thunder.wav"
+start = 2.2
+length = 7.5
+channels = 2
+
+[sound.layer.clip.credit]
+title = "Rain and Thunder 4"
+author = "FlatHill"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/FlatHill/sounds/237729/"
+
+[[sound.layer.clip]]
+file = "../../cache/fs_237729_rain_and_thunder.wav"
+start = 11.8
+length = 6.0
+channels = 2
+
+[sound.layer.clip.credit]
+title = "Rain and Thunder 4"
+author = "FlatHill"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+url = "https://freesound.org/people/FlatHill/sounds/237729/"
